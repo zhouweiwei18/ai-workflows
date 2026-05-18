@@ -1,0 +1,41 @@
+{
+  "skill_name": "markitdown",
+  "evals": [
+    {
+      "id": 1,
+      "name": "convert-pdf-to-markdown",
+      "prompt": "I have a PDF file at `evals/files/test.pdf`. Can you convert it to markdown using markitdown and show me the output?",
+      "expected_output": "The markdown content extracted from the PDF file",
+      "files": ["evals/files/test.pdf"],
+      "expectations": [
+        "The output is valid markdown text (not raw binary)",
+        "The output contains text extracted from the PDF (not empty)",
+        "The conversion uses the markitdown library"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "convert-docx-to-markdown",
+      "prompt": "Please convert this Word document to markdown for me: `evals/files/test.docx`. I want to see the content.",
+      "expected_output": "The markdown content extracted from the DOCX file",
+      "files": ["evals/files/test.docx"],
+      "expectations": [
+        "The output is valid markdown text",
+        "The output contains text extracted from the DOCX",
+        "The conversion uses the markitdown library"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "convert-xlsx-to-markdown",
+      "prompt": "Could you use markitdown to convert this Excel file `evals/files/test.xlsx` into markdown? Show me the result.",
+      "expected_output": "The markdown content extracted from the XLSX file",
+      "files": ["evals/files/test.xlsx"],
+      "expectations": [
+        "The output is valid markdown text",
+        "The output contains data extracted from the spreadsheet",
+        "The conversion uses the markitdown library"
+      ]
+    }
+  ]
+}
